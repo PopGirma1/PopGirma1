@@ -13,15 +13,24 @@ As the **Founder & CEO of Venus Software Academy**, I lead a technology company 
 - **Artificial Intelligence:** AI engineering and intelligent automation.
 - **Digital Transformation:** Business process digitization and integrated management systems.
 
-### Selected Software Products
+### Software Product Portfolio
 
-| Product | Focus |
-| --- | --- |
-| Hospital Management System | Healthcare operations |
-| Clinic Management System | Local-network healthcare management |
-| Inventory Management System | Online and offline inventory operations |
-| Multi-Branch Inventory Management System | Centralized inventory and branch management |
-| Financial Tracking System | Financial records and reporting |
+At **Venus Software Academy**, we develop industry-specific software for businesses, healthcare providers, educational institutions, and other organizations. Our portfolio includes online, offline, and multi-branch solutions designed around practical operational needs.
+
+| Software Product | Deployment Mode | Primary Focus |
+| --- | --- | --- |
+| Venus Inventory Management System | Online & Offline | Inventory, stock control, and multi-branch operations |
+| Venus Digital QR Menu & Ordering System | Online & Offline | Digital menus and ordering for hotels, restaurants, and cafés |
+| Venus Hospital Management System | Online | Hospital operations and healthcare administration |
+| Venus Clinic Management System | Offline (LAN) | Clinic operations and local-network management |
+| Venus Flour Mill Management System | Offline | Flour mill business operations |
+| Venus E-Commerce Marketplace System | Online | Digital commerce and marketplace management |
+| Venus Travel Agency Management System | Online | Travel agency operations |
+| Venus Event Management & Smart Ticketing System | Online | Event administration and digital ticketing |
+| VenusLearn – Advanced Learning Management Platform | Online | Digital education and learning management |
+| Venus Pension Management System | Online | Pension administration and management |
+
+Our additional custom software solutions include a **Financial Tracking System** for financial records and reporting.
 
 ## Technical Expertise
 
@@ -44,7 +53,7 @@ Flutter, Django, and PostgreSQL form the core technology stack for much of my cu
 | Cross-Platform Development | Flutter, Dart, mobile, desktop and web applications |
 | Backend Engineering | Django, Python, REST APIs, Flask, Node.js, Express.js |
 | Database Engineering | PostgreSQL, SQLite, MySQL, MongoDB |
-| Web Development | React, Angular, JavaScript, HTML, CSS |
+| Web Development | React, JavaScript, HTML, CSS |
 | Deployment & DevOps | Linux, Nginx, Docker, GitHub Actions, Git, Google Cloud |
 
 ## What I Do
@@ -63,7 +72,7 @@ I am open to custom software development projects, AI initiatives, technology ed
 ## Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/girmay-tadese-840041189/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@venusonlinesoftware)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@VenusSoftwareAcademy)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PopGirma1?tab=repositories)
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge)](https://popgirma1.github.io/portfolio/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:girmaytadesepop@gmail.com)
